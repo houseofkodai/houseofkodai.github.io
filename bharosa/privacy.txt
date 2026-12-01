@@ -1,0 +1,53 @@
+Privacy Policy - BharOSa
+App: BharOSa (in.bharos.a)
+Effective: 1 December 2026
+
+BharOSa is a home screen replacement for Android. It is built to work entirely
+on your device: it has no accounts, no advertising, no analytics and no server
+of its own.
+
+INFORMATION THE APP ACCESSES
+
+- List of installed apps. BharOSa reads the apps installed on your device so it
+  can show them in the app list, match them in search and launch them. It uses
+  the QUERY_ALL_PACKAGES permission for this and nothing else.
+- Wallpaper. Your wallpaper is drawn behind the home screen by the Android
+  system; the app does not read, store or transmit it.
+
+WHAT IS NOT COLLECTED
+
+BharOSa does not collect, transmit or sell personal data. Specifically, it does
+not collect your location, contacts, messages, calendar, photos, microphone or
+camera data, or any device identifier. The app declares no internet permission,
+so it cannot send data off the device.
+
+DATA STORED ON YOUR DEVICE
+
+Your settings - hidden apps, left/right swipe shortcuts and the single-match
+auto-launch preference - are stored privately inside the app's own storage on
+your device. They are not backed up to us and are removed when you uninstall
+the app.
+
+WEB SEARCH
+
+When you type a query and press enter, BharOSa hands the text to the web browser
+you already have installed, using the search engine you selected. The app itself
+makes no network request; the search happens in your browser under that site's
+own privacy policy.
+
+THIRD PARTIES
+
+BharOSa contains no third-party SDKs, advertising libraries or trackers.
+
+CHILDREN
+
+BharOSa is not directed at children under 13 and collects no data from any user.
+
+CHANGES
+
+If this policy changes, the new version will be published at this address with
+an updated effective date.
+
+CONTACT
+
+Questions about this policy: karthik@houseofkodai.in
